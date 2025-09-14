@@ -1,0 +1,49 @@
+import java.util.Scanner;
+
+public class Mileage{
+   public static void main(String[] args){
+	
+    Scanner input = new Scanner(System.in);
+
+	System.out.print("Enter the miles driven: ");
+	double miles = input.nextDouble();
+
+	
+	System.out.print("Enter the gallons used: ");
+	double gallon = input.nextDouble();
+
+	 double totalMile = 0;
+	 double totalGallon = 0;
+	 double count = 0;
+ 
+	while(mile != -1 && gallon != -1){
+	 totalMile = totalMile + miles;
+
+	  totalGallon = totalGallon + gallon;
+	   count++;
+
+	  System.out.print("Enter the miles driven(input ends if it is -1): ");
+	  miles = input.nextDouble();
+
+	   System.out.print("Enter the gallons used: ");
+	    gallon = input.nextDouble();
+
+	}
+		if(count != -1){
+		double average = (totalMile + totalGallon) / count;
+		System.out.printf("The mile per gallon for the %d trip is %d", count, average);
+		}
+
+		else{
+		   System.out.print(no miles and gallons were entered);
+		}
+
+          // System.out.print(totalMile);
+	  // System.out.print(totalGallon);
+	  
+
+	
+
+	
+  }
+}
